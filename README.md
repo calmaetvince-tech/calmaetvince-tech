@@ -4,11 +4,11 @@ I build AI tools for people who have never written a prompt. They say what they 
 
 Until October 2025 I worked behind a bar in Rhodes, Greece. Everything on this page came after that.
 
-**How I work:** AI coding agents, mainly Claude Code, write all my code. Another agent or a different model reviews it. I decide what to build, write the instructions, run the database changes, set up the services, and test the result.
+**How I work:** AI coding agents, mainly Claude Code, write all my code, and a second agent or a different model reviews it. I decide what to build, write the instructions, run the database changes, set up the services and test the result. If something breaks, it's on me.
 
 [LinkedIn](https://www.linkedin.com/in/alexios-tsakalis-795100276)
 
-Most of my code is private, because it runs live products. The code of the voice tool and the game is public, and for the rest I show how it works.
+Most of my code is private because it runs live products. You can read the code of the voice tool and the game. For the rest, I show how it works.
 
 ## LittleWishFilms
 
@@ -16,13 +16,13 @@ Most of my code is private, because it runs live products. The code of the voice
 
 <img src="images/littlewishfilms-stories.gif" width="100%" alt="Five Santa stories on the LittleWishFilms site, each card playing its own clip: The Northern Lights, The Book, The Letter, Milk & Cookies and The Sleigh">
 
-Personalised videos, in two ways. In the first, Santa says a child's name in one of five ready stories. The video is usually ready in a few minutes, and an email tells you when it is.
+Personalised videos, made in one of two ways. In the first, Santa says a child's name in one of five ready stories. It's usually ready in a few minutes, and you get an email when it is.
 
 ![Christmas 2026 partnership: €1 from every Santa Christmas video or pack goes to the organisation “The Smile of the Child”, until 7 January 2027](images/littlewishfilms-smile-of-the-child-2.jpg)
 
 This Christmas, €1 from every Santa Christmas video or pack goes to the organisation “The Smile of the Child”, until 7 January 2027.
 
-The other way is the Workshop. You say who the video is for and what they should hear, by typing or talking, and pick a hero or describe your own. You see a first picture, and the video comes after that.
+The other way is the Workshop. You say who the video is for and what they should hear, by typing or talking, and pick a hero or describe your own. You see a first picture before the video is made.
 
 ![One real wish in the Workshop, start to finish: say it, see the plan, it paints, the first picture, it films, the video](images/littlewishfilms-workshop-steps.jpg)
 
@@ -46,7 +46,7 @@ A model from a different provider reviews the plan before filming, and two model
 
 ![How it works: interview, then look, cast and set, a second opinion from another model, you say yes, film and check](images/video-studio-flow.png)
 
-**The idea behind it:** a misunderstanding is cheap before filming and expensive after it. So the agent says what it understood, and films only after you say yes.
+**The idea behind it:** fixing a misunderstanding costs little before filming and a lot after it. So the agent says what it understood, and films only after you say yes.
 
 I also built voice replacement with ElevenLabs Speech to Speech, which keeps the timing and emotion of the original.
 
@@ -94,7 +94,7 @@ A chat assistant answers questions from each project's live data. A coding agent
 
 ![How it works: ask for a fix, it investigates, I approve the plan, checks run, I merge](images/command-center-flow.png)
 
-**The idea behind it:** the agent does the work and I make the two decisions, what to change and when to merge.
+**The idea behind it:** the agent does the work. I decide what to change and when to merge.
 
 Built with Next.js, Supabase and the Claude Agent SDK. There is no screenshot because the screens show private project data.
 
