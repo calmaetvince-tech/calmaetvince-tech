@@ -1,0 +1,96 @@
+# Alexios Tsakalis
+
+I build AI tools for people who have never written a prompt. They say what they want in their own words, see the price, and get a video.
+
+Until October 2025 I worked behind a bar in Rhodes, Greece. Everything on this page came after that. I work with Claude Code every day.
+
+[littlewishfilms.com](https://www.littlewishfilms.com/en) · [LinkedIn](https://www.linkedin.com/in/alexios-tsakalis-795100276)
+
+Most of my code is private, because it runs live products. The code of the voice tool is public, and for the rest I show how it works.
+
+## LittleWishFilms
+
+*Co-founder and only developer · live since November 2026 · [visit the site](https://www.littlewishfilms.com/en)*
+
+![Five Santa stories on the LittleWishFilms site: The Northern Lights, The Book, The Letter, Milk & Cookies and The Sleigh](images/littlewishfilms.jpg)
+
+Personalised videos, in two ways. In the first, Santa says a child's name in one of five ready stories.
+
+The second is the Factory. You say who the video is for and what they should hear, by typing or talking, and pick a hero or describe your own. You see a first picture, and the video comes after that.
+
+![The Factory: a chat that asks who the wish is for, with a row of heroes such as Santa, a fox and a dragon](images/littlewishfilms-factory.jpg)
+
+![The three steps of the Factory: say what you'd like, see the first picture, get the video](images/littlewishfilms-factory-steps.jpg)
+
+The site runs in 7 languages and takes real payments.
+
+![How it works: pick a story, give the name, see the price and press once, the video is made, watch and download. If it fails, the money goes back to your balance.](images/littlewishfilms-flow.png)
+
+**The idea behind it:** nobody should pay by surprise. The button shows the price, and if the price changed in the meantime, the server refuses the order and charges nothing.
+
+Built with Next.js, Supabase, Stripe and Claude.
+
+## ElevenLabs voice tool
+
+*Public code · [see the repository](https://github.com/calmaetvince-tech/elevenlabs-voice-tool)*
+
+![Terminal output: the tool prints the cost and refuses without --yes, then saves the audio and captions](images/voice-run.png)
+
+A command-line tool that turns a script into narration, with captions timed to each word.
+
+![How it works: read the script, check every word, show the cost, record, time the captions](images/voice-flow.png)
+
+**The idea behind it:** a mistake in the script should cost nothing. Everything that can be checked is checked before the first paid request.
+
+Built with Node and the ElevenLabs API, with no other packages.
+
+## AI video studio for creators
+
+*Developer in a small team · April to September 2026*
+
+I built the creative agent. It interviews you about the video, builds the look, the cast and the set, and draws a storyboard. It was still behind a feature flag when I finished there, so it wasn't public.
+
+![How it works: interview, then look, cast and set, a second opinion from another model, you say yes, film and check](images/video-studio-flow.png)
+
+**The idea behind it:** a misunderstanding is cheap before filming and expensive after it. So the agent says what it understood, and films only after you say yes.
+
+I also built voice replacement with ElevenLabs Speech to Speech, which keeps the timing and emotion of the original. The code belongs to the team, so there are no screenshots here.
+
+## Command Center
+
+*My own dashboard for all my projects · private*
+
+A chat assistant answers questions from each project's live data. A coding agent prepares fixes, and I decide what goes in.
+
+![How it works: ask for a fix, it investigates, I approve the plan, checks run, I merge](images/command-center-flow.png)
+
+**The idea behind it:** the agent does the work and I make the two decisions, what to change and when to merge.
+
+Built with Next.js, Supabase and the Claude Agent SDK. There is no screenshot because the screens show private project data.
+
+## WinWin Rhodes
+
+*Booking site for trips and activities on Rhodes · [visit the site](https://winwin-rhodes.vercel.app/en)*
+
+![The WinWin Rhodes home page: Discover and book the island, with photos of Lindos, Tsambika Beach and the Old Town](images/winwin.jpg)
+
+A site where visitors can book boat trips, dives and tours with local partners. The interface is in 14 languages.
+
+![How it works: choose a trip, pay, confirm, tell the partner, cancel or refund](images/winwin-flow.png)
+
+**The idea behind it:** partners already keep a calendar, so the site works with it. Seats sold online appear in the partner's own Google Calendar.
+
+Built with Next.js, Supabase, Stripe and next-intl.
+
+## Stickman Startup
+
+*YouTube and TikTok channel · [watch on YouTube](https://www.youtube.com/@StickmanStartup)*
+
+<a href="https://www.youtube.com/watch?v=sbUwuY_Iw4A"><img src="images/stickman-ai-is-guessing.jpg" width="49%" alt="Thumbnail of How AI Works, episode 8: AI is guessing?!"></a>
+<a href="https://www.youtube.com/watch?v=fuXiwNBHUrA"><img src="images/stickman-startup.jpg" width="49%" alt="Thumbnail of the episode GitHub or Vercel?"></a>
+
+A channel that teaches beginners to build apps with AI.
+
+![How it works: pick a topic, write the script, record the voice, animate, publish](images/stickman-flow.png)
+
+**The idea behind it:** each scene is React code, so fixing a mistake is a code change and a new render.
