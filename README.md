@@ -100,11 +100,11 @@ Built with Next.js, Supabase and the Claude Agent SDK. There is no screenshot be
 
 ## WinWin Rhodes
 
-*Booking site for trips and activities on Rhodes · [visit the site](https://winwin-rhodes.vercel.app/en)*
+*Prototype booking site for trips and activities on Rhodes*
 
 ![The WinWin Rhodes home page: Discover and book the island, with photos of Lindos, Tsambika Beach and the Old Town](images/winwin.jpg)
 
-A site where visitors can book boat trips, dives and tours with local partners. The interface is in 14 languages.
+A site for booking boat trips, dives and tours with local partners. It is still a demo: the listings are demo data and payments run in test mode. The interface is in 14 languages.
 
 ![How it works: choose a trip, pay, confirm, tell the partner, cancel or refund](images/winwin-flow.png)
 
