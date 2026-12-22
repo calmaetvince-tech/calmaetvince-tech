@@ -18,7 +18,7 @@ Most of my code is private, because it runs live products. The code of the voice
 
 A first-person game in a rainy neon city, in the browser. You have one rocket launcher, and the police go from one star to five.
 
-**Made in about 50 hours, for OpenAI's 72-hour GPT-6.3 Astra challenge.**
+**Made during OpenAI's 72-hour GPT-6.3 Astra challenge, on a regular ChatGPT subscription.** It took about 50 hours from the first idea to the submission, including the time I waited for my usage limit to reset.
 
 It is the most liked of the 980 worlds in the [GPT-6.3 Astra Worlds gallery](https://gpt-6-3-astra-worlds.openai.chatgpt.site/gallery?sort=most), with 44 likes. The picture shows 852 because more worlds were added after voting closed.
 
