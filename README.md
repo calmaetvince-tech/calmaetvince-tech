@@ -18,7 +18,7 @@ This Christmas, €1 from every purchase goes to the organisation “The Smile o
 
 ![Five Santa stories on the LittleWishFilms site: The Northern Lights, The Book, The Letter, Milk & Cookies and The Sleigh](images/littlewishfilms.jpg)
 
-Personalised videos, in two ways. In the first, Santa says a child's name in one of five ready stories.
+Personalised videos, in two ways. In the first, Santa says a child's name in one of five ready stories. The video is usually ready in a few minutes, and an email tells you when it is.
 
 The second is the Workshop. You say who the video is for and what they should hear, by typing or talking, and pick a hero or describe your own. You see a first picture, and the video comes after that.
 
