@@ -32,7 +32,7 @@ The site runs in 7 languages and takes real payments. Every payment gets a tax r
 
 ![How it works: pick a story, give the name, see the price and press once, the video is made, watch and download. If it fails, the money goes back to your balance.](images/littlewishfilms-flow.png)
 
-**The idea behind it:** nobody should pay by surprise. The button shows the price, and if the price changed in the meantime, the server refuses the order and charges nothing.
+Nobody should pay by surprise. The button shows the price, and if the price changed in the meantime, the server refuses the order and charges nothing.
 
 Built with Next.js, Supabase, Stripe and Claude.
 
@@ -46,11 +46,11 @@ A model from a different provider reviews the plan before filming, and two model
 
 ![How it works: interview, then look, cast and set, a second opinion from another model, you say yes, film and check](images/video-studio-flow.png)
 
-**The idea behind it:** fixing a misunderstanding costs little before filming and a lot after it. So the agent says what it understood, and films only after you say yes.
+Fixing a misunderstanding costs little before filming and a lot after it. So the agent says what it understood, and films only after you say yes.
 
 I also built voice replacement with ElevenLabs Speech to Speech, which keeps the timing and emotion of the original.
 
-**What broke, and what I changed:** in production, a step in my voice feature hung until the server stopped it. The refund never ran, and the video stayed stuck. I put a time limit on every step, so a hang now fails and gives the money back.
+**What broke, and what I changed:** in production, a step in my voice feature hung until the server stopped it. The refund never ran, and the video stayed stuck. I put a time limit on every step, so a stuck step now fails and the money goes back.
 
 The code belongs to the team, so there are no screenshots here.
 
@@ -64,7 +64,7 @@ A command-line tool that turns a script into narration, with captions timed to e
 
 ![How it works: read the script, check every word, show the cost, record, time the captions](images/voice-flow.png)
 
-**The idea behind it:** a mistake in the script should cost nothing. Everything that can be checked is checked before the first paid request.
+A mistake in the script should cost nothing. Everything that can be checked is checked before the first paid request.
 
 Built with Node and the ElevenLabs API, with no other packages.
 
@@ -82,7 +82,7 @@ A first-person game in a rainy neon city, in the browser. You have one rocket la
 
 It is the most liked of the 980 worlds in the [GPT-6.3 Astra Worlds gallery](https://gpt-6-3-astra-worlds.openai.chatgpt.site/gallery?sort=most), with 44 likes. The picture shows 852 because more worlds were added after voting closed.
 
-**The idea behind it:** you should understand it in one second. I dropped two earlier ideas and went through 16 versions. Codex with GPT-6.3 Astra wrote the code. I directed it and checked every version.
+I wanted people to understand it in one second. I dropped two earlier ideas and went through 16 versions. Codex with GPT-6.3 Astra wrote the code. I directed it and checked every version.
 
 Built with Three.js, Rapier and Vite.
 
@@ -93,8 +93,6 @@ Built with Three.js, Rapier and Vite.
 A chat assistant answers questions from each project's live data. A coding agent prepares fixes, and I decide what goes in.
 
 ![How it works: ask for a fix, it investigates, I approve the plan, checks run, I merge](images/command-center-flow.png)
-
-**The idea behind it:** the agent does the work. I decide what to change and when to merge.
 
 Built with Next.js, Supabase and the Claude Agent SDK. There is no screenshot because the screens show private project data.
 
@@ -108,7 +106,7 @@ A site for booking boat trips, dives and tours with local partners. It is still 
 
 ![How it works: choose a trip, pay, confirm, tell the partner, cancel or refund](images/winwin-flow.png)
 
-**The idea behind it:** partners already keep a calendar, so the site works with it. Seats sold online appear in the partner's own Google Calendar.
+Partners already keep a calendar, so the site works with it. Seats sold online appear in the partner's own Google Calendar.
 
 Built with Next.js, Supabase, Stripe and next-intl.
 
@@ -123,4 +121,4 @@ A channel that teaches beginners to build apps with AI.
 
 ![How it works: pick a topic, write the script, record the voice, animate, publish](images/stickman-flow.png)
 
-**The idea behind it:** each scene is React code, so fixing a mistake is a code change and a new render.
+Each scene is React code, so fixing a mistake is a code change and a new render.
