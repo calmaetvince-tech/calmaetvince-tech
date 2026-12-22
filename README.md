@@ -30,7 +30,7 @@ Built with Three.js, Rapier and Vite.
 
 *Co-founder and only developer · live since November 2026 · [visit the site](https://www.littlewishfilms.com/en)*
 
-![Christmas 2026 partnership: €1 from every Santa Christmas video or pack goes to the organisation “The Smile of the Child”, until 7 January 2027](images/littlewishfilms-smile-of-the-child.jpg)
+![Christmas 2026 partnership: €1 from every Santa Christmas video or pack goes to the organisation “The Smile of the Child”, until 7 January 2027](images/littlewishfilms-smile-of-the-child-2.jpg)
 
 This Christmas, €1 from every Santa Christmas video or pack goes to the organisation “The Smile of the Child”, until 7 January 2027.
 
