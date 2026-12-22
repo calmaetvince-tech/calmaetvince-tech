@@ -12,15 +12,19 @@ Most of my code is private, because it runs live products. The code of the voice
 
 *Co-founder and only developer · live since November 2026 · [visit the site](https://www.littlewishfilms.com/en)*
 
+![Christmas 2026 partnership: €1 from every purchase, a video or a pack, goes to the organisation “The Smile of the Child”, until 7 January 2027](images/littlewishfilms-smile-of-the-child.jpg)
+
+This Christmas, €1 from every purchase goes to the organisation “The Smile of the Child”, until 7 January 2027.
+
 ![Five Santa stories on the LittleWishFilms site: The Northern Lights, The Book, The Letter, Milk & Cookies and The Sleigh](images/littlewishfilms.jpg)
 
 Personalised videos, in two ways. In the first, Santa says a child's name in one of five ready stories.
 
-The second is the Factory. You say who the video is for and what they should hear, by typing or talking, and pick a hero or describe your own. You see a first picture, and the video comes after that.
+The second is the Workshop. You say who the video is for and what they should hear, by typing or talking, and pick a hero or describe your own. You see a first picture, and the video comes after that.
 
-![The Factory: a chat that asks who the wish is for, with a row of heroes such as Santa, a fox and a dragon](images/littlewishfilms-factory.jpg)
+![One real wish in the Workshop, start to finish: say it, see the plan, it paints, the first picture, it films, the video](images/littlewishfilms-workshop-steps.jpg)
 
-![The three steps of the Factory: say what you'd like, see the first picture, get the video](images/littlewishfilms-factory-steps.jpg)
+![The same wish recorded on the live site: the chat, the plan, the first picture with live progress, the filming, and the finished video of a fox saying happy birthday to Lily](images/littlewishfilms-workshop.gif)
 
 The site runs in 7 languages and takes real payments.
 
