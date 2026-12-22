@@ -12,11 +12,13 @@ Most of my code is private, because it runs live products. The code of the voice
 
 *Idea and direction · December 2026 · [play it](https://stickmanstartup.itch.io/they-gave-me-a-rocket) · [watch the trailer](https://www.youtube.com/watch?v=T4fu7Lsm0eE) · [see the code](https://github.com/calmaetvince-tech/they-gave-me-a-rocket)*
 
+<img src="images/rocket-gallery-first.png" width="100%" alt="The gallery sorted by most liked: They Gave Me a Rocket is first with 44 likes">
+
 <img src="images/rocket-gameplay.gif" width="100%" alt="Gameplay: a rocket hits police cars, the helicopter comes down, and a whole tower collapses">
 
 A first-person game in a rainy neon city, in the browser. You have one rocket launcher, and the police go from one star to five.
 
-It is the most liked of the 980 worlds in the [GPT-6.3 Astra Worlds gallery](https://gpt-6-3-astra-worlds.openai.chatgpt.site/gallery?sort=most), with 44 likes.
+It is the most liked of the 980 worlds in the [GPT-6.3 Astra Worlds gallery](https://gpt-6-3-astra-worlds.openai.chatgpt.site/gallery?sort=most), with 44 likes. The picture shows 852 because more worlds were added after voting closed.
 
 **The idea behind it:** you should understand it in one second. I dropped two earlier ideas, and it took about 50 hours and 16 versions. Codex with GPT-6.3 Astra wrote the code. I directed it and checked every version.
 
