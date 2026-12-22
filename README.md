@@ -34,7 +34,7 @@ Built with Three.js, Rapier and Vite.
 
 This Christmas, €1 from every purchase goes to the organisation “The Smile of the Child”, until 7 January 2027.
 
-![Five Santa stories on the LittleWishFilms site: The Northern Lights, The Book, The Letter, Milk & Cookies and The Sleigh](images/littlewishfilms.jpg)
+<img src="images/littlewishfilms-stories.gif" width="100%" alt="Five Santa stories on the LittleWishFilms site, each card playing its own clip: The Northern Lights, The Book, The Letter, Milk & Cookies and The Sleigh">
 
 Personalised videos, in two ways. In the first, Santa says a child's name in one of five ready stories. The video is usually ready in a few minutes, and an email tells you when it is.
 
