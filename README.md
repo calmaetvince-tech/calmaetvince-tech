@@ -30,9 +30,9 @@ Built with Three.js, Rapier and Vite.
 
 *Co-founder and only developer · live since November 2026 · [visit the site](https://www.littlewishfilms.com/en)*
 
-![Christmas 2026 partnership: €1 from every purchase, a video or a pack, goes to the organisation “The Smile of the Child”, until 7 January 2027](images/littlewishfilms-smile-of-the-child.jpg)
+![Christmas 2026 partnership: €1 from every Santa Christmas video or pack goes to the organisation “The Smile of the Child”, until 7 January 2027](images/littlewishfilms-smile-of-the-child.jpg)
 
-This Christmas, €1 from every purchase goes to the organisation “The Smile of the Child”, until 7 January 2027.
+This Christmas, €1 from every Santa Christmas video or pack goes to the organisation “The Smile of the Child”, until 7 January 2027.
 
 <img src="images/littlewishfilms-stories.gif" width="100%" alt="Five Santa stories on the LittleWishFilms site, each card playing its own clip: The Northern Lights, The Book, The Letter, Milk & Cookies and The Sleigh">
 
