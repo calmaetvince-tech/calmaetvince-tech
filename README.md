@@ -4,7 +4,7 @@ I build AI tools for people who have never written a prompt. They say what they 
 
 Until October 2025 I worked behind a bar in Rhodes, Greece. Everything on this page came after that. I work with Claude Code every day.
 
-[littlewishfilms.com](https://www.littlewishfilms.com/en) · [LinkedIn](https://www.linkedin.com/in/alexios-tsakalis-795100276)
+· [LinkedIn](https://www.linkedin.com/in/alexios-tsakalis-795100276)
 
 Most of my code is private, because it runs live products. The code of the voice tool and the game is public, and for the rest I show how it works.
 
