@@ -24,7 +24,7 @@ The second is the Workshop. You say who the video is for and what they should he
 
 ![One real wish in the Workshop, start to finish: say it, see the plan, it paints, the first picture, it films, the video](images/littlewishfilms-workshop-steps.jpg)
 
-![The same wish recorded on the live site: the chat, the plan, the first picture with live progress, the filming, and the finished video of a fox saying happy birthday to Lily](images/littlewishfilms-workshop.gif)
+<img src="images/littlewishfilms-workshop.gif" width="100%" alt="The same wish recorded on the live site: the chat, the plan, the first picture with live progress, the filming, and the finished video of a fox saying happy birthday to Lily">
 
 The site runs in 7 languages and takes real payments.
 
