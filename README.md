@@ -4,9 +4,7 @@ I build AI tools for people who have never written a prompt. They say what they 
 
 Until October 2025 I worked behind a bar in Rhodes, Greece. Everything on this page came after that.
 
-**How I work:** AI coding agents, mainly Claude Code, write all my code. I decide what to build, write the instructions, run the database changes, set up the services, and test the result.
-
-**I'm looking for an applied AI or product engineering role, remote.**
+**How I work:** AI coding agents, mainly Claude Code, write all my code. Another agent or a different model reviews it. I decide what to build, write the instructions, run the database changes, set up the services, and test the result.
 
 [LinkedIn](https://www.linkedin.com/in/alexios-tsakalis-795100276)
 
