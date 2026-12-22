@@ -26,7 +26,7 @@ The second is the Workshop. You say who the video is for and what they should he
 
 <img src="images/littlewishfilms-workshop.gif" width="100%" alt="The same wish recorded on the live site: the chat, the plan, the first picture with live progress, the filming, and the finished video of a fox saying happy birthday to Lily">
 
-The site runs in 7 languages and takes real payments.
+The site runs in 7 languages and takes real payments. Every payment gets a tax receipt, issued through the provider Elorus and sent to the Greek tax authority.
 
 ![How it works: pick a story, give the name, see the price and press once, the video is made, watch and download. If it fails, the money goes back to your balance.](images/littlewishfilms-flow.png)
 
